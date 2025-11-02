@@ -1,0 +1,11 @@
+{
+  "name": "time-range-merger",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "A Node.js module for merging discontinuous time ranges within a threshold"
+}
